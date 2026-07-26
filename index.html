@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developer Skill Quizzes: Find the Gaps Before the Interview Does</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e0b1a;
+    --panel:#171330;
+    --panel-2:#120e27;
+    --line:#2a2450;
+    --text:#ece9fb;
+    --muted:#a39fc6;
+    --accent:#8b5cf6;
+    --accent-2:#c4b5fd;
+    --maxw:940px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Manrope',system-ui,sans-serif;font-size:17px;line-height:1.65}
+  a{color:var(--accent-2);text-decoration:none}
+  a:hover{text-decoration:underline;text-underline-offset:3px}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:'Sora',sans-serif;font-weight:600;line-height:1.14;letter-spacing:-0.02em}
+
+  header{padding:82px 0 44px}
+  .tag{font-family:'Sora',sans-serif;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--accent-2);text-transform:uppercase;margin-bottom:18px}
+  header h1{font-size:clamp(33px,5.6vw,54px);max-width:16ch;margin-bottom:20px;background:linear-gradient(92deg,#fff 30%,var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  header p{color:var(--muted);font-size:clamp(17px,2.2vw,20px);max-width:56ch}
+
+  section{padding:38px 0}
+  h2{font-size:clamp(24px,3.6vw,32px);margin-bottom:14px}
+  p.body{color:var(--muted);margin-bottom:20px}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:8px 0}
+  .q{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;position:relative;overflow:hidden}
+  .q::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,var(--accent),transparent)}
+  .q .lvl{font-family:'Sora',sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-2);margin-bottom:10px}
+  .q h3{font-size:19px;margin-bottom:8px}
+  .q p{color:var(--muted);font-size:15px}
+
+  .cta{background:radial-gradient(120% 140% at 0% 0%,#2a2160,#171330);border:1px solid var(--line);border-radius:22px;padding:48px 36px;text-align:center;margin:34px 0 10px}
+  .cta h2{margin-bottom:12px}
+  .cta p{color:var(--muted);max-width:48ch;margin:0 auto 24px}
+  .btn{display:inline-block;font-family:'Sora',sans-serif;font-weight:600;background:var(--accent);color:#fff;padding:14px 30px;border-radius:12px;font-size:16px}
+  .btn:hover{text-decoration:none;filter:brightness(1.1)}
+
+  footer{border-top:1px solid var(--line);padding:32px 0 60px;text-align:center;color:var(--muted);font-size:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}header{padding:58px 0 32px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="tag">Self-assessment</div>
+    <h1>Find the gaps before the interview does</h1>
+    <p>An honest half-hour with a few good questions beats another polished bullet point on your CV. Here is how to use developer skill quizzes as a diagnostic, not a game.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Why self-testing beats self-estimating</h2>
+    <p class="body">Most developers rate their own skills from memory, and memory flatters. You remember the framework you were fluent in two years ago as if it were current, and you quietly overrate the areas you rarely touch. A short quiz replaces that guesswork with signal: it shows you which topics you can still reason about cold and which have gone rusty. That is exactly the information an interviewer will extract in the first twenty minutes, so it is better to find it yourself first.</p>
+
+    <h2>What a good quiz actually measures</h2>
+    <p class="body">The useful questions are not trivia. Memorizing a standard-library method name proves little. What matters is whether you can predict behavior, spot a bug, choose between two approaches, and explain a tradeoff. When you pick practice questions, favor the ones that make you reason over the ones that make you recall. Below is the kind of coverage worth checking before a loop.</p>
+
+    <div class="grid">
+      <div class="q">
+        <div class="lvl">Fundamentals</div>
+        <h3>Language behavior</h3>
+        <p>Scope, async, memory, equality, type coercion &mdash; the edges where confident developers still trip.</p>
+      </div>
+      <div class="q">
+        <div class="lvl">Frontend</div>
+        <h3>Rendering &amp; state</h3>
+        <p>Reconciliation, effects, re-render triggers, and why a component updates when you did not expect it to.</p>
+      </div>
+      <div class="q">
+        <div class="lvl">Backend</div>
+        <h3>Data &amp; APIs</h3>
+        <p>Indexing, transactions, N+1 queries, idempotency, and where a naive endpoint falls over under load.</p>
+      </div>
+      <div class="q">
+        <div class="lvl">Systems</div>
+        <h3>Design tradeoffs</h3>
+        <p>Caching, queues, consistency, and when a simpler design beats the impressive one.</p>
+      </div>
+    </div>
+
+    <h2 style="margin-top:34px">Turn a score into a plan</h2>
+    <p class="body">A number on its own does nothing. The value is in what you do next: take the two topics you scored worst on, and spend your prep time there rather than re-reading what you already know. This is the opposite of comfortable studying, and it is why targeted self-testing moves the interview needle more than another pass over your strengths. If you keep the input honest, you close real gaps instead of imaginary ones.</p>
+    <p class="body">Self-assessment also sharpens the rest of your search. Knowing your actual level helps you aim at roles that fit, and it makes any matching tool more accurate, because the clearer your real skill profile, the better the roles that come back to you. You can start with a set of <a href="https://talentprofile.net/quizz">developer skill quizzes</a> built around this reason-over-recall idea.</p>
+
+    <div class="cta">
+      <h2>Know your level, then get matched to it</h2>
+      <p>Check your gaps, then drop your CV and let matching aim at roles that fit your real stack.</p>
+      <a class="btn" href="https://talentprofile.net/drop-cv">Upload your CV &mdash; free</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Independent resource. Links point to <a href="https://talentprofile.net/">TalentProfile</a>, an AI job-matching platform for developers &middot;
+    <a href="https://talentprofile.net/quizz">Skill quizzes</a> &middot;
+    <a href="https://talentprofile.net/jobs">Browse jobs</a>
+  </div>
+</footer>
+
+</body>
+</html>
